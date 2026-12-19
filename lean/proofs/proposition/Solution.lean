@@ -1799,7 +1799,7 @@ private lemma det_Vmat_mul_add_k (k n : ℕ) (hk : 0 < k) :
     _ = (-1 : ℤ[X]) ^ ((k + 1).choose 2 * (n + 1)) * (-(uNeg k) ^ 2) * CiglerConjecture14.wronskian k n := by
         rw [hkk1]; ring
 
-theorem wishpool_target_proof : wishpool_target_prop := by
+theorem wishpool_solution : wishpool_target_prop := by
   intro k n hk
   have hws := weightedSquares_eq_wronskian k n
   refine ⟨?_, hws⟩
